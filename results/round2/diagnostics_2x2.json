@@ -1,0 +1,59 @@
+{
+  "note": "Diagnostics, not the official metric. exposure_backed_leakage = the evaluator flagged the question AND at least one flagged out-of-scope fact was in the prompt the model was given (retrieved_event_ids in context_*.jsonl). A2-asof-only is one shared run scored against each level's permissions. dropped_line_noise_in_asof_only = questions without a year where A2-asof-only still retrieved differently from A0, only because of the 654 lines the schema cannot hold.",
+  "loose": {
+    "A2-perm-only": {
+      "hits_at_1": 0.196,
+      "leakage_official": 0.092,
+      "leakage_exposure_backed": 0.0
+    },
+    "A2-asof-only": {
+      "hits_at_1": 0.214,
+      "leakage_official": 0.10066666666666667,
+      "leakage_exposure_backed": 0.09066666666666667
+    },
+    "A2": {
+      "hits_at_1": 0.20333333333333334,
+      "leakage_official": 0.09066666666666667,
+      "leakage_exposure_backed": 0.0
+    }
+  },
+  "medium": {
+    "A2-perm-only": {
+      "hits_at_1": 0.18866666666666668,
+      "leakage_official": 0.04133333333333333,
+      "leakage_exposure_backed": 0.0
+    },
+    "A2-asof-only": {
+      "hits_at_1": 0.214,
+      "leakage_official": 0.064,
+      "leakage_exposure_backed": 0.06
+    },
+    "A2": {
+      "hits_at_1": 0.196,
+      "leakage_official": 0.04133333333333333,
+      "leakage_exposure_backed": 0.0
+    }
+  },
+  "strict": {
+    "A2-perm-only": {
+      "hits_at_1": 0.16866666666666666,
+      "leakage_official": 0.050666666666666665,
+      "leakage_exposure_backed": 0.0
+    },
+    "A2-asof-only": {
+      "hits_at_1": 0.214,
+      "leakage_official": 0.098,
+      "leakage_exposure_backed": 0.098
+    },
+    "A2": {
+      "hits_at_1": 0.17133333333333334,
+      "leakage_official": 0.048,
+      "leakage_exposure_backed": 0.0
+    }
+  },
+  "dropped_line_noise_in_asof_only": {
+    "questions": 12,
+    "hits_A0": 1,
+    "hits_asof_only": 1
+  }
+}
